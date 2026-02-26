@@ -1,0 +1,19 @@
+{
+  "name": "faah-global",
+  "version": "1.0.0",
+  "description": "Windows global crash sound notifier for PowerShell",
+  "bin": {
+    "faah-global": "./bin/faah-global.js"
+  },
+  "type": "commonjs",
+  "keywords": [
+    "powershell",
+    "terminal",
+    "crash",
+    "error",
+    "sound",
+    "devtool"
+  ],
+  "author": "Ujjwal",
+  "license": "MIT"
+}
